@@ -1,0 +1,1 @@
+<?php echo "Hello, Heroku! Laboratory Work 2 is done."; ?>
